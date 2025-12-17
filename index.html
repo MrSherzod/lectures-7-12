@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>Computer Science – FULL Exam Encyclopedia (Lectures 7–12)</title>
+<style>
+:root{
+ --bg:#f8fafc;--card:#ffffff;--primary:#1d4ed8;--accent:#0ea5e9;
+ --def:#eef2ff;--exp:#f0fdf4;--exam:#ecfeff;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:Segoe UI,Arial,sans-serif;background:var(--bg);line-height:1.8;color:#0f172a}
+header{background:linear-gradient(135deg,var(--primary),var(--accent));color:#fff;padding:40px 20px;text-align:center}
+nav{position:sticky;top:0;background:#020617;padding:12px;display:flex;gap:16px;justify-content:center;flex-wrap:wrap}
+nav a{color:#e5e7eb;text-decoration:none;font-weight:600}
+nav a:hover{color: aqua;}
+main{max-width:1300px;margin:auto;padding:30px}
+section{background:var(--card);padding:35px;margin-bottom:45px;border-radius:18px;box-shadow:0 14px 35px rgba(0,0,0,.08)}
+h2{color:var(--primary);border-bottom:3px solid #e5e7eb;padding-bottom:8px}
+h3{margin-top:32px}
+ul,ol{margin-left:25px}
+.definition{background:var(--def);border-left:7px solid var(--primary);padding:16px;margin:18px 0;border-radius:10px}
+.explain{background:var(--exp);border-left:7px solid #22c55e;padding:16px;margin:16px 0;border-radius:10px}
+.exam{background:var(--exam);border-left:7px solid var(--accent);padding:16px;margin:16px 0;border-radius:10px;font-weight:600}
+pre{background:#020617;color:#e5e7eb;padding:16px;border-radius:10px;overflow-x:auto}
+footer{text-align:center;background:#020617;color:#e5e7eb;padding:25px}
+</style>
+</head>
+<body>
+
+<header>
+<h1>Computer Science – COMPLETE Exam Knowledge Base</h1>
+<p>Lectures 7–12 • Every term explained • No missing concepts</p>
+</header>
+
+<nav>
+<a href="#l7">Networks</a>
+<a href="#l8">Algorithms I</a>
+<a href="#l9">Algorithms II</a>
+<a href="#l10">Data Structures</a>
+<a href="#l11">Languages</a>
+<a href="#l12">Software Eng</a>
+</nav>
+
+<main>
+
+<section id="l7">
+<h2>Lecture 7 – Computer Networks (FULL)</h2>
+
+<h3>Internet – Complete Explanation</h3>
+<div class="definition">The Internet is a global, packet-switched network of networks that uses standardized protocols to connect billions of devices.</div>
+<div class="explain">The Internet is not one big network. It is thousands of independent networks that agree to communicate using the same rules. Data is split into packets, sent independently, and reassembled at the destination.</div>
+
+<ul>
+<li><b>Host / End System:</b> Any device connected to the Internet that runs applications (PC, phone, server).</li>
+<li><b>Client:</b> A host that requests services (browser).</li>
+<li><b>Server:</b> A host that provides services (web server, mail server).</li>
+<li><b>Packet:</b> A small chunk of data with headers (IP address, protocol info).</li>
+<li><b>Packet Switching:</b> Packets share network links; routes can change dynamically.</li>
+</ul>
+
+<h3>Bandwidth, Latency, Throughput</h3>
+<div class="explain">
+<b>Bandwidth</b> = maximum data rate (speed limit).<br>
+<b>Latency</b> = delay from sender to receiver.<br>
+<b>Throughput</b> = actual achieved data rate.
+</div>
+
+<h3>Network Edge vs Network Core</h3>
+<ul>
+<li><b>Edge:</b> Hosts and access networks.</li>
+<li><b>Core:</b> High-speed routers forwarding packets.</li>
+</ul>
+
+<h3>Protocols – FULL</h3>
+<div class="definition">A protocol defines message format, order, and actions taken upon transmission or reception.</div>
+<ul>
+<li><b>HTTP:</b> Transfers web pages (request/response).</li>
+<li><b>HTTPS:</b> HTTP + encryption (TLS).</li>
+<li><b>FTP:</b> File transfer.</li>
+<li><b>SMTP:</b> Sending email.</li>
+<li><b>POP3 / IMAP:</b> Retrieving email.</li>
+<li><b>DNS:</b> Translates domain names to IP addresses.</li>
+</ul>
+<div class="explain"><b>DNS Example:</b> When you type google.com, DNS converts it into an IP address like 142.250.74.206.</div>
+
+<h3>TCP vs UDP</h3>
+<ul>
+<li><b>TCP:</b> Reliable, ordered, congestion control, slower.</li>
+<li><b>UDP:</b> No reliability, no order, faster.</li>
+</ul>
+<div class="explain">Video calls use UDP to avoid delays. File downloads use TCP to avoid data loss.</div>
+
+<h3>OSI / TCP-IP Layers</h3>
+<ul>
+<li><b>Application:</b> User protocols (HTTP, FTP, DNS).</li>
+<li><b>Transport:</b> End-to-end communication.</li>
+<li><b>Network:</b> Logical addressing and routing (IP).</li>
+<li><b>Data Link:</b> Frame delivery (Ethernet, Wi-Fi).</li>
+<li><b>Physical:</b> Bits as signals.</li>
+</ul>
+
+<h3>Network Devices</h3>
+<ul>
+<li><b>Repeater:</b> Amplifies signal.</li>
+<li><b>Bridge:</b> Connects LANs.</li>
+<li><b>Switch:</b> Multi-port bridge.</li>
+<li><b>Router:</b> Connects different networks using IP.</li>
+</ul>
+</section>
+
+<section id="l8">
+<h2>Lecture 8 – Algorithms I (FULL)</h2>
+<div class="definition">An algorithm is a finite, ordered, unambiguous set of executable steps that solves a problem.</div>
+<div class="explain">If an algorithm never ends, depends on creativity, or is unclear, it is NOT an algorithm.</div>
+
+<h3>Algorithm Properties</h3>
+<ul>
+<li><b>Ordered:</b> Steps follow a sequence.</li>
+<li><b>Unambiguous:</b> Each step has one meaning.</li>
+<li><b>Executable:</b> A computer can perform it.</li>
+<li><b>Finite:</b> Terminates.</li>
+</ul>
+
+<h3>Representation</h3>
+<ul>
+<li>Pseudocode</li>
+<li>Flowcharts</li>
+</ul>
+
+<h3>Classic Problems</h3>
+<ul>
+<li><b>Number Bracelets:</b> Demonstrates cycles.</li>
+<li><b>River Crossing:</b> Constraint satisfaction.</li>
+<li><b>Chain Cutting:</b> Optimization.</li>
+</ul>
+</section>
+
+<section id="l9">
+<h2>Lecture 9 – Algorithms II (FULL)</h2>
+
+<h3>Quines</h3>
+<div class="definition">A quine outputs its own source code without reading it.</div>
+<pre>s='s=%r;print(s%%s)'
+print(s%s)</pre>
+
+<h3>Sorting Algorithms</h3>
+<ul>
+<li><b>Selection Sort:</b> Always finds minimum. O(n²).</li>
+<li><b>Insertion Sort:</b> Good for small datasets.</li>
+</ul>
+
+<h3>Searching</h3>
+<ul>
+<li><b>Sequential:</b> O(n).</li>
+<li><b>Binary:</b> O(log n), sorted input required.</li>
+</ul>
+
+<h3>Big-O FULL</h3>
+<div class="explain">Big-O ignores constants and measures growth.</div>
+<ul>
+<li>O(1): Constant</li>
+<li>O(log n): Divide and conquer</li>
+<li>O(n): Linear</li>
+<li>O(n log n): Efficient sorting</li>
+<li>O(n²): Nested loops</li>
+<li>2ⁿ: Exponential</li>
+</ul>
+
+<h3>Correctness</h3>
+<ul>
+<li><b>Precondition</b></li>
+<li><b>Invariant</b></li>
+<li><b>Postcondition</b></li>
+</ul>
+</section>
+
+<section id="l10">
+<h2>Lecture 10 – Data Abstractions (FULL)</h2>
+
+<h3>Memory & Pointers</h3>
+<div class="explain">Pointers store memory addresses and allow dynamic structures.</div>
+
+<h3>Arrays</h3>
+<ul>
+<li>Contiguous memory</li>
+<li>Fast access O(1)</li>
+<li>Expensive resizing</li>
+</ul>
+
+<h3>Linked Lists</h3>
+<ul>
+<li>Nodes + pointers</li>
+<li>Dynamic size</li>
+<li>Slow access O(n)</li>
+</ul>
+
+<h3>Stack</h3>
+<ul><li>LIFO – function calls, undo</li></ul>
+
+<h3>Queue</h3>
+<ul><li>FIFO – scheduling</li></ul>
+
+<h3>Trees & BST</h3>
+<ul>
+<li>Hierarchical data</li>
+<li>BST maintains order</li>
+<li>Traversal defines visiting order</li>
+</ul>
+</section>
+
+<section id="l11">
+<h2>Lecture 11 – Programming Languages (FULL)</h2>
+
+<h3>Language Generations</h3>
+<ul>
+<li>1st: Binary</li>
+<li>2nd: Assembly</li>
+<li>3rd: High-level</li>
+<li>4th: Portable languages</li>
+<li>5th: Natural language driven</li>
+</ul>
+
+<h3>Compilation vs Interpretation</h3>
+<div class="explain">Compiled code is faster. Interpreted code is more flexible.</div>
+
+<h3>Prolog</h3>
+<div class="definition">A declarative language based on logic.</div>
+<div class="explain">You describe facts and rules; Prolog finds answers automatically.</div>
+</section>
+
+<section id="l12">
+<h2>Lecture 12 – Software Engineering (FULL)</h2>
+
+<h3>SDLC</h3>
+<div class="explain">Dividing development into stages reduces risk and cost.</div>
+<ol>
+<li>Requirements</li>
+<li>Design</li>
+<li>Implementation</li>
+<li>Testing</li>
+<li>Deployment</li>
+<li>Maintenance</li>
+<li>Retirement</li>
+</ol>
+
+<h3>Testing Types</h3>
+<ul>
+<li>Unit</li>
+<li>Integration</li>
+<li>System</li>
+</ul>
+
+<h3>Python Idioms</h3>
+<ul>
+<li>List comprehensions</li>
+<li>with</li>
+<li>zip, enumerate</li>
+<li>EAFP</li>
+<li>Generators</li>
+<li>f-strings</li>
+</ul>
+</section>
+
+</main>
+
+<footer>
+<p>Absolute maximum coverage • Exam safe</p>
+</footer>
+
+</body>
+</html>
